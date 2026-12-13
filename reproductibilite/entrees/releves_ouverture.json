@@ -1,0 +1,90 @@
+[
+  {
+    "company_name": "Aker BP",
+    "year": 2021,
+    "currency": "USD",
+    "fx_lcu_per_usd": 1,
+    "assets_opening_native": 14511859000,
+    "source_url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2023/03/24/586091_Aker_BP_Annual_report_2022.pdf",
+    "locator": "Rapport annuel 2022, note 1.30, retraitements au 1er janvier 2021",
+    "note": "Actif 2020 de 12 420 091 kUSD majoré de 2 091 768 kUSD selon le retraitement des immobilisations corporelles. Le retraitement d’impôt différé ne change que le passif et les capitaux propres.",
+    "base_source_url": "https://financialfilings.com/filings/aker-bp/annual-report/2022/2618226/"
+  },
+  {
+    "company_name": "Energean",
+    "year": 2021,
+    "currency": "USD",
+    "fx_lcu_per_usd": 1,
+    "assets_opening_native": 4135013000,
+    "source_url": "https://www.energean.com/media/5496/2021_annual-report-eng.pdf#page=180",
+    "locator": "Rapport annuel 2021, bilan consolidé, comparatif 2020",
+    "note": "Total de l’actif consolidé au 31 décembre 2020.",
+    "base_source_url": null
+  },
+  {
+    "company_name": "EnQuest",
+    "year": 2022,
+    "currency": "USD",
+    "fx_lcu_per_usd": 1,
+    "assets_opening_native": 4365633000,
+    "source_url": "https://www.enquest.com/fileadmin/content/Annual_Reports/Annual_Reports/2022_ARA_-_vF1.pdf#page=127",
+    "locator": "Rapport annuel 2022, p. 125, bilan consolidé, comparatif 2021",
+    "note": "Total de l’actif consolidé au 31 décembre 2021.",
+    "base_source_url": null
+  },
+  {
+    "company_name": "Frontera Energy",
+    "year": 2022,
+    "currency": "USD",
+    "fx_lcu_per_usd": 1,
+    "assets_opening_native": 2611080000,
+    "source_url": "https://cdn.financialreports.eu/financialreports/media/filings/44143/2022/RNS/44143_rns_2022-03-02_b9bd74b4-27c4-4ab8-a5cb-fdf42f0e8cc9.pdf#page=9",
+    "locator": "Comptes audités 2021, p. 8, bilan consolidé",
+    "note": "Total de l’actif consolidé au 31 décembre 2021.",
+    "base_source_url": null
+  },
+  {
+    "company_name": "Nostrum Oil & Gas",
+    "year": 2022,
+    "currency": "USD",
+    "fx_lcu_per_usd": 1,
+    "assets_opening_native": 565308000,
+    "source_url": "https://www.nostrumoilandgas.com/wp-content/uploads/2023/06/23071_Nostrum_AR2022_ENG-WEB.pdf#page=139",
+    "locator": "Rapport annuel 2022, bilan consolidé, comparatif 2021",
+    "note": "Total de l’actif consolidé au 31 décembre 2021.",
+    "base_source_url": null
+  },
+  {
+    "company_name": "Tullow Oil",
+    "year": 2022,
+    "currency": "USD",
+    "fx_lcu_per_usd": 1,
+    "assets_opening_native": 5540600000,
+    "source_url": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000071133/NI-000071133.pdf#page=118",
+    "locator": "Rapport annuel 2022, p. 116, bilan consolidé, comparatif 2021",
+    "note": "Total de l’actif consolidé au 31 décembre 2021.",
+    "base_source_url": null
+  },
+  {
+    "company_name": "Holcim",
+    "year": 2024,
+    "currency": "CHF",
+    "fx_lcu_per_usd": 0.8800813008130081,
+    "assets_opening_native": 52686000000,
+    "source_url": "https://www.holcim.com/sites/holcim/files/docs/28022025-finance-holcim-fy-2024-report-en.pdf#page=133",
+    "locator": "Rapport annuel 2024, p. 131, bilan consolidé, comparatif 2023",
+    "note": "L’actif d’ouverture et de clôture inclut Amrize. Le résultat des activités poursuivies l’exclut, donc le ROA reste sans valeur pour ce périmètre.",
+    "base_source_url": null
+  },
+  {
+    "company_name": "Holcim",
+    "year": 2025,
+    "currency": "CHF",
+    "fx_lcu_per_usd": 0.8292035398230089,
+    "assets_opening_native": 54285000000,
+    "source_url": "https://www.holcim.com/sites/holcim/files/docs/27022026-holcim-financial-report-2025.pdf#page=5",
+    "locator": "Rapport financier 2025, bilan consolidé, comparatif 2024 et note 2.3",
+    "note": "L’actif d’ouverture au 31 décembre 2024 inclut Amrize avant la scission. L’actif de clôture l’exclut, donc le ROA reste sans valeur pour ce périmètre.",
+    "base_source_url": null
+  }
+]

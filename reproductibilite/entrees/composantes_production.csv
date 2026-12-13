@@ -1,0 +1,104 @@
+company,source_id,source_locator,asset,operator,reported_or_aggregated_volume,unit,contribution_boe
+Aker BP,no_aker_prd,1028599,TAMBAR,Aker BP ASA,0.19143,million Sm3 gross oil equivalent,1204094.7
+Aker BP,no_aker_prd,21675433,EDVARD GRIEG,Aker BP ASA,4.681453,million Sm3 gross oil equivalent,29446339.37
+Aker BP,no_aker_prd,22492497,BØYLA,Aker BP ASA,0.409729,million Sm3 gross oil equivalent,2577195.41
+Aker BP,no_aker_prd,23384520,IVAR AASEN,Aker BP ASA,1.851861,million Sm3 gross oil equivalent,11648205.69
+Aker BP,no_aker_prd,2845712,ALVHEIM,Aker BP ASA,2.031155,million Sm3 gross oil equivalent,12775964.950000001
+Aker BP,no_aker_prd,31164600,SKOGUL,Aker BP ASA,0.185361,million Sm3 gross oil equivalent,1165920.69
+Aker BP,no_aker_prd,3392471,VILJE,Aker BP ASA,0.133365,million Sm3 gross oil equivalent,838865.8500000001
+Aker BP,no_aker_prd,34833011,SOLVEIG,Aker BP ASA,1.199429,million Sm3 gross oil equivalent,7544408.41
+Aker BP,no_aker_prd,38542241,ÆRFUGL NORD,Aker BP ASA,0.806625,million Sm3 gross oil equivalent,5073671.25
+Aker BP,no_aker_prd,43485,HOD,Aker BP ASA,0.74623,million Sm3 gross oil equivalent,4693786.699999999
+Aker BP,no_aker_prd,43548,VALHALL,Aker BP ASA,2.503011,million Sm3 gross oil equivalent,15743939.19
+Aker BP,no_aker_prd,43800,ULA,Aker BP ASA,0.657116,million Sm3 gross oil equivalent,4133259.64
+Aker BP,no_aker_prd,4380167,VOLUND,Aker BP ASA,0.149739,million Sm3 gross oil equivalent,941858.31
+Aker BP,no_aker_prd,4704482,SKARV,Aker BP ASA,8.793247,million Sm3 gross oil equivalent,55309523.629999995
+Vår Energi,no_var_prd,3505505,RINGHORNE ØST,Vår Energi ASA,0.050078,million Sm3 gross oil equivalent,314990.62
+Vår Energi,no_var_prd,43562,BALDER,Vår Energi ASA,1.320157,million Sm3 gross oil equivalent,8303787.53
+Vår Energi,no_var_prd,5774394,GOLIAT,Vår Energi ASA,2.812107,million Sm3 gross oil equivalent,17688153.03
+EnQuest,uk_enquest,2023 monthly records,CRATHES,ENQUEST PLC,53683,m3 oil and condensate,337655.3334
+EnQuest,uk_enquest,2023 monthly records,CRATHES,ENQUEST PLC,3141,thousand m3 produced gas,18487.228017449997
+EnQuest,uk_enquest,2023 monthly records,GADWALL,ENQUEST PLC,9297,m3 oil and condensate,58476.270599999996
+EnQuest,uk_enquest,2023 monthly records,GADWALL,ENQUEST PLC,1169,thousand m3 produced gas,6880.4742287166655
+EnQuest,uk_enquest,2023 monthly records,GOOSANDER,ENQUEST PLC,26616,m3 oil and condensate,167409.3168
+EnQuest,uk_enquest,2023 monthly records,GOOSANDER,ENQUEST PLC,858,thousand m3 produced gas,5049.997338099999
+EnQuest,uk_enquest,2023 monthly records,GROUSE,ENQUEST PLC,23641,m3 oil and condensate,148697.1618
+EnQuest,uk_enquest,2023 monthly records,GROUSE,ENQUEST PLC,1798,thousand m3 produced gas,10582.628454433332
+EnQuest,uk_enquest,2023 monthly records,KITTIWAKE,ENQUEST PLC,0,m3 oil and condensate,0.0
+EnQuest,uk_enquest,2023 monthly records,KITTIWAKE,ENQUEST PLC,0,thousand m3 produced gas,0.0
+EnQuest,uk_enquest,2023 monthly records,KRAKEN,ENQUEST PLC,911907,m3 oil and condensate,5735712.6486
+EnQuest,uk_enquest,2023 monthly records,KRAKEN,ENQUEST PLC,32269,thousand m3 produced gas,189928.1632903833
+EnQuest,uk_enquest,2023 monthly records,KRAKEN NORTH,ENQUEST PLC,177784,m3 oil and condensate,1118225.8032
+EnQuest,uk_enquest,2023 monthly records,KRAKEN NORTH,ENQUEST PLC,6217,thousand m3 produced gas,36591.88047898333
+EnQuest,uk_enquest,2023 monthly records,MAGNUS,ENQUEST PLC,790654,m3 oil and condensate,4973055.5292
+EnQuest,uk_enquest,2023 monthly records,MAGNUS,ENQUEST PLC,150662,thousand m3 produced gas,886763.0523925666
+EnQuest,uk_enquest,2023 monthly records,MAGNUS SOUTH,ENQUEST PLC,0,m3 oil and condensate,0.0
+EnQuest,uk_enquest,2023 monthly records,MAGNUS SOUTH,ENQUEST PLC,0,thousand m3 produced gas,0.0
+EnQuest,uk_enquest,2023 monthly records,MALLARD,ENQUEST PLC,42430,m3 oil and condensate,266876.214
+EnQuest,uk_enquest,2023 monthly records,MALLARD,ENQUEST PLC,5999,thousand m3 produced gas,35308.78092221666
+EnQuest,uk_enquest,2023 monthly records,SCOLTY,ENQUEST PLC,108209,m3 oil and condensate,680612.9682
+EnQuest,uk_enquest,2023 monthly records,SCOLTY,ENQUEST PLC,6633,thousand m3 produced gas,39040.36403684999
+Serica Energy,uk_serica,2023 monthly records,BRUCE,SERICA ENERGY,51302,m3 oil and condensate,322679.3196
+Serica Energy,uk_serica,2023 monthly records,BRUCE,SERICA ENERGY,230842,thousand m3 produced gas,1358684.7150602331
+Serica Energy,uk_serica,2023 monthly records,KEITH,SERICA ENERGY,0,m3 oil and condensate,0.0
+Serica Energy,uk_serica,2023 monthly records,KEITH,SERICA ENERGY,0,thousand m3 produced gas,0.0
+Serica Energy,uk_serica,2023 monthly records,RHUM,SERICA ENERGY,38588,m3 oil and condensate,242710.8024
+Serica Energy,uk_serica,2023 monthly records,RHUM,SERICA ENERGY,1420558,thousand m3 produced gas,8361088.716336432
+GeoPark,anh_oil,worksheet row 107,CHACHALACA,GEOPARK COLOMBIA S.A.S.,130.20000000000002,bbl,130.20000000000002
+GeoPark,anh_oil,worksheet row 116,CHIRICOCA,GEOPARK COLOMBIA S.A.S.,98334.84,bbl,98334.84
+GeoPark,anh_oil,worksheet row 183,GUACO,GEOPARK COLOMBIA S.A.S.,59711.11,bbl,59711.11
+GeoPark,anh_oil,worksheet row 204,JACAMAR,GEOPARK COLOMBIA S.A.S.,48320.6,bbl,48320.6
+GeoPark,anh_oil,worksheet row 205,JACANA,GEOPARK COLOMBIA S.A.S.,9801974.69,bbl,9801974.69
+GeoPark,anh_oil,worksheet row 262,MAX,GEOPARK COLOMBIA S.A.S.,84151.19,bbl,84151.19
+GeoPark,anh_oil,worksheet row 309,PLATANILLO,AMERISUR EXPLORACION COLOMBIA LTD,767438.65,bbl,767438.65
+GeoPark,anh_oil,worksheet row 345,SALTADOR,GEOPARK COLOMBIA S.A.S.,140052.74,bbl,140052.74
+GeoPark,anh_oil,worksheet row 362,TARO TARO,GEOPARK COLOMBIA S.A.S.,66413.4,bbl,66413.4
+GeoPark,anh_oil,worksheet row 369,TIGANA,GEOPARK COLOMBIA S.A.S.,6898205.3100000005,bbl,6898205.3100000005
+GeoPark,anh_oil,worksheet row 370,TIGANA,GEOPARK COLOMBIA S.A.S.,1778063.58,bbl,1778063.58
+GeoPark,anh_oil,worksheet row 372,TILO,GEOPARK COLOMBIA S.A.S.,89170.28,bbl,89170.28
+GeoPark,anh_oil,worksheet row 381,TORITOS,GEOPARK COLOMBIA S.A.S.,116799.93000000001,bbl,116799.93000000001
+GeoPark,anh_oil,worksheet row 385,TOROROI,GEOPARK COLOMBIA S.A.S.,23225.010000000002,bbl,23225.010000000002
+GeoPark,anh_oil,worksheet row 391,TUA,GEOPARK COLOMBIA S.A.S.,886722.6,bbl,886722.6
+GeoPark,anh_oil,worksheet row 418,ZORZAL,GEOPARK COLOMBIA S.A.S.,26689.97,bbl,26689.97
+GeoPark,anh_gas,worksheet row 170,JACANA,GEOPARK COLOMBIA S.A.S.,275.623,MMscf,45937.166666666664
+GeoPark,anh_gas,worksheet row 245,PLATANILLO,AMERISUR EXPLORACION COLOMBIA LTD,142.17157,MMscf,23695.261666666665
+GeoPark,anh_gas,worksheet row 296,TIGANA,GEOPARK COLOMBIA S.A.S.,52.143620000000006,MMscf,8690.603333333334
+GeoPark,anh_gas,worksheet row 297,TIGANA,GEOPARK COLOMBIA S.A.S.,14.329049999999999,MMscf,2388.1749999999997
+GeoPark,anh_gas,worksheet row 298,TILO,GEOPARK COLOMBIA S.A.S.,26.5746,MMscf,4429.099999999999
+GeoPark,anh_gas,worksheet row 307,TORITOS,GEOPARK COLOMBIA S.A.S.,1.25669,MMscf,209.44833333333332
+GeoPark,anh_gas,worksheet row 311,TUA,GEOPARK COLOMBIA S.A.S.,48.87286,MMscf,8145.4766666666665
+GeoPark,anh_gas,worksheet row 329,ZORZAL,GEOPARK COLOMBIA S.A.S.,3.20583,MMscf,534.305
+Canacol Energy,anh_oil,worksheet row 321,RANCHO HERMOSO,CANACOL ENERGY COLOMBIA SAS,302806.1,bbl,302806.1
+Canacol Energy,anh_oil,worksheet row 322,RANCHO HERMOSO,CANACOL ENERGY COLOMBIA SAS,167909.46,bbl,167909.46
+Canacol Energy,anh_gas,worksheet row 15,ACORDEON,CNE OIL & GAS S A S,0.01209,MMscf,2.121052631578947
+Canacol Energy,anh_gas,worksheet row 19,AGUAS VIVAS,CANACOL ENERGY COLOMBIA SAS,10189.22468,MMscf,1787583.2771929821
+Canacol Energy,anh_gas,worksheet row 21,ALBOKA,CNE OIL & GAS S A S,0.0244,MMscf,4.280701754385965
+Canacol Energy,anh_gas,worksheet row 29,ARANDALA,CANACOL ENERGY COLOMBIA SAS,269.51099,MMscf,47282.629824561394
+Canacol Energy,anh_gas,worksheet row 33,ARIANNA,CANACOL ENERGY COLOMBIA SAS,0.07742,MMscf,13.582456140350876
+Canacol Energy,anh_gas,worksheet row 50,BREVA,CANACOL ENERGY COLOMBIA SAS,134.83123,MMscf,23654.601754385963
+Canacol Energy,anh_gas,worksheet row 59,CAÑAFLECHA,CANACOL ENERGY COLOMBIA SAS,257.97955,MMscf,45259.570175438595
+Canacol Energy,anh_gas,worksheet row 60,CAÑAHUATE,CANACOL ENERGY COLOMBIA SAS,1699.81268,MMscf,298212.75087719294
+Canacol Energy,anh_gas,worksheet row 61,CAÑANDONGA,CANACOL ENERGY COLOMBIA SAS,4.21011,MMscf,738.6157894736842
+Canacol Energy,anh_gas,worksheet row 71,CARAMBOLO,CANACOL ENERGY COLOMBIA SAS,0.02108,MMscf,3.6982456140350877
+Canacol Energy,anh_gas,worksheet row 99,CLARINETE,CNE OIL & GAS S A S,16264.4609,MMscf,2853414.1929824557
+Canacol Energy,anh_gas,worksheet row 100,CLARINETE,CNE OIL & GAS S A S,17347.07082,MMscf,3043345.7578947367
+Canacol Energy,anh_gas,worksheet row 101,CLAXON,CNE OIL & GAS S A S,1704.7884999999999,MMscf,299085.7017543859
+Canacol Energy,anh_gas,worksheet row 115,CORNAMUSA,CANACOL ENERGY COLOMBIA SAS,347.87140999999997,MMscf,61030.07192982455
+Canacol Energy,anh_gas,worksheet row 138,DIVIDIVI,CNE OIL & GAS S A S,11.10916,MMscf,1948.975438596491
+Canacol Energy,anh_gas,worksheet row 148,FRESA,CANACOL ENERGY COLOMBIA SAS,282.9556,MMscf,49641.33333333333
+Canacol Energy,anh_gas,worksheet row 177,KATANA,CANACOL ENERGY COLOMBIA SAS,35.44511,MMscf,6218.440350877192
+Canacol Energy,anh_gas,worksheet row 205,LULO,CANACOL ENERGY COLOMBIA SAS,3812.38937,MMscf,668840.2403508772
+Canacol Energy,anh_gas,worksheet row 222,NELSON,CANACOL ENERGY COLOMBIA SAS,5653.31429,MMscf,991809.5245614034
+Canacol Energy,anh_gas,worksheet row 223,NISPERO,CANACOL ENERGY COLOMBIA SAS,607.61457,MMscf,106599.04736842103
+Canacol Energy,anh_gas,worksheet row 235,PALMER,CANACOL ENERGY COLOMBIA SAS,1017.0657,MMscf,178432.5789473684
+Canacol Energy,anh_gas,worksheet row 237,Pandereta,CNE OIL & GAS S A S,5623.23624,MMscf,986532.6736842105
+Canacol Energy,anh_gas,worksheet row 255,RANCHO HERMOSO,CANACOL ENERGY COLOMBIA SAS,35.20211,MMscf,6175.808771929824
+Canacol Energy,anh_gas,worksheet row 256,RANCHO HERMOSO,CANACOL ENERGY COLOMBIA SAS,2.02557,MMscf,355.36315789473684
+Canacol Energy,anh_gas,worksheet row 283,SAXOFON,CNE OIL & GAS S A S,262.74197000000004,MMscf,46095.08245614035
+Canacol Energy,anh_gas,worksheet row 308,TORONJA,CANACOL ENERGY COLOMBIA SAS,651.3937199999999,MMscf,114279.59999999998
+GeoPark,geo_ar,PDF p66,Espejo,GeoPark,67,working-interest boe/day,48910.0
+GeoPark,geo_ar,PDF p69,Fell,GeoPark,1720,working-interest boe/day,627800.0
+Tullow Oil,ghana,PDF p33,Jubilee,Tullow Oil,30444217,bbl,30444217
+Tullow Oil,ghana,PDF p33,Jubilee,Tullow Oil,77900.05,MMscf,12983341.666666666
+Tullow Oil,ghana,PDF p34,TEN,Tullow Oil,6716278,bbl,6716278
+Tullow Oil,ghana,PDF p34,TEN,Tullow Oil,50068.9,MMscf,8344816.666666666

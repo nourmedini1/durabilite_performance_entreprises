@@ -1,0 +1,416 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "url": "dataset.csv",
+  "dc:title": "Durabilité et performance des entreprises, 2021–2025",
+  "dc:description": "Les définitions, la provenance et les conditions de réutilisation sont documentées dans metadata.csv.",
+  "dialect": {
+    "encoding": "utf-8",
+    "header": true,
+    "delimiter": ",",
+    "lineTerminators": [
+      "\r\n"
+    ],
+    "trim": false
+  },
+  "tableSchema": {
+    "null": "",
+    "primaryKey": [
+      "company_id",
+      "year"
+    ],
+    "columns": [
+      {
+        "name": "company_name",
+        "datatype": "string",
+        "dc:description": "Nom d’affichage de l’entité de reporting. La clé du panel utilise company_id et year."
+      },
+      {
+        "name": "year",
+        "datatype": "integer",
+        "dc:description": "Année d’observation. Les comptes sont rattachés à l’année de clôture renseignée par la source.",
+        "required": true
+      },
+      {
+        "name": "country",
+        "datatype": "string",
+        "dc:description": "Pays du siège de référence, en code ISO 3166-1 alpha-3."
+      },
+      {
+        "name": "sector",
+        "datatype": "string",
+        "dc:description": "Activité principale harmonisée pour le regroupement. Le libellé transmis reste dans sector_reported."
+      },
+      {
+        "name": "source_group",
+        "datatype": "string",
+        "dc:description": "Code de provenance ou de suivi. amont_2021_2024 désigne les 16 producteurs de pétrole et de gaz suivis de 2021 à 2024. amont_cdp_2023_extension désigne les trois producteurs supplémentaires observés en 2023."
+      },
+      {
+        "name": "scope_1_emissions",
+        "datatype": "decimal",
+        "dc:description": "Émissions directes du périmètre de la source. Généralement en tCO₂e. Holcim publie en tCO₂ avec couverture et arrondi documentés. Unité de référence tCO₂e."
+      },
+      {
+        "name": "scope_2_emissions",
+        "datatype": "decimal",
+        "dc:description": "Émissions indirectes selon la méthode de localisation. Généralement en tCO₂e. Holcim publie en tCO₂. La colonne scope_2_market_tco2e fournit les valeurs de marché. Unité de référence tCO₂e."
+      },
+      {
+        "name": "scope_3_emissions",
+        "datatype": "decimal",
+        "dc:description": "Valeur Scope 3 publiée ou reprise par l’équipe. Vérifier scope_3_coverage et les catégories déclarées. Unité de référence tCO₂e."
+      },
+      {
+        "name": "scope_2_market_tco2e",
+        "datatype": "decimal",
+        "dc:description": "Scope 2 fondé sur le marché. Utiliser scope_2_emissions pour la méthode de localisation. Unité de référence tCO₂e."
+      },
+      {
+        "name": "scope_2_unspecified_tco2e",
+        "datatype": "decimal",
+        "dc:description": "Scope 2 transmis sans méthode confirmée. Unité de référence tCO₂e."
+      },
+      {
+        "name": "scope_1_2_reported_tco2e",
+        "datatype": "decimal",
+        "dc:description": "Total Scope 1 et 2 indiqué par la source. Disponible notamment lorsqu’un scope seul manque. Unité de référence tCO₂e."
+      },
+      {
+        "name": "revenue",
+        "datatype": "decimal",
+        "dc:description": "Chiffre d’affaires annuel. Unité de référence USD courants."
+      },
+      {
+        "name": "net_income",
+        "datatype": "decimal",
+        "dc:description": "Résultat net annuel. Unité de référence USD courants."
+      },
+      {
+        "name": "total_assets",
+        "datatype": "decimal",
+        "dc:description": "Actifs à la clôture de l’exercice. Unité de référence USD courants."
+      },
+      {
+        "name": "profit_margin_pct",
+        "datatype": "decimal",
+        "dc:description": "Marge nette calculée sur le même jeu de comptes. Unité de référence %."
+      },
+      {
+        "name": "return_on_assets_pct",
+        "datatype": "decimal",
+        "dc:description": "Rentabilité des actifs moyens d’ouverture et de clôture. Unité de référence %."
+      },
+      {
+        "name": "emissions_intensity",
+        "datatype": "decimal",
+        "dc:description": "Scope 1 et Scope 2 de localisation par million USD de chiffre d’affaires observé pour un périmètre concordant et documenté. Unité de référence tCO₂e / M USD."
+      },
+      {
+        "name": "emissions_intensity_indicative_tco2e_per_musd",
+        "datatype": "decimal",
+        "dc:description": "Ratio indicatif (Scope 1 + Scope 2 utilisé par l’équipe) / chiffre d’affaires USD en millions. Le périmètre des comptes et des émissions peut différer. Unité de référence tCO₂e / M USD."
+      },
+      {
+        "name": "indicative_scope_2_basis",
+        "datatype": "string",
+        "dc:description": "Méthode associée au Scope 2 du ratio indicatif. ‘total publié, méthode non précisée’ désigne un total fourni par l’émetteur."
+      },
+      {
+        "name": "production_boe",
+        "datatype": "decimal",
+        "dc:description": "Production annuelle de pétrole et de gaz en barils équivalent pétrole sur le périmètre documenté. Unité de référence boe."
+      },
+      {
+        "name": "scope1_2_intensity_kgco2e_per_boe",
+        "datatype": "decimal",
+        "dc:description": "Scope 1 et 2 location-based en kg CO₂e par boe. Unité de référence kgCO₂e / boe."
+      },
+      {
+        "name": "sustainability_score",
+        "datatype": "decimal",
+        "dc:description": "Score global WBA, édition 2023. Unité de référence points sur 100."
+      },
+      {
+        "name": "wba_act_score",
+        "datatype": "decimal",
+        "dc:description": "Score de transition climatique ACT du benchmark WBA 2023. Unité de référence points ACT."
+      },
+      {
+        "name": "wba_act_core_grade",
+        "datatype": "string",
+        "dc:description": "Classe ordinale ACT Core transmise. Édition à vérifier avant de comparer entre secteurs ou exercices."
+      },
+      {
+        "name": "wba_just_transition_score_100",
+        "datatype": "decimal",
+        "dc:description": "Score Just Transition transmis, sur sa propre échelle. Unité de référence points sur 100."
+      },
+      {
+        "name": "wba_score_reported_100",
+        "datatype": "decimal",
+        "dc:description": "Score attribué à WBA par l’équipe. Benchmark et année d’évaluation non documentés. Unité de référence points sur 100."
+      },
+      {
+        "name": "sustainability_score_other_reported_100",
+        "datatype": "decimal",
+        "dc:description": "Score transmis sur 100 dont le référentiel manque ou dont l’équivalence avec WBA reste inconnue. Unité de référence points sur 100."
+      },
+      {
+        "name": "cdp_climate_score",
+        "datatype": "string",
+        "dc:description": "Note CDP Climate Change 2024, renseignée sur la ligne d’activité 2023."
+      },
+      {
+        "name": "cdp_assessment_year",
+        "datatype": "integer",
+        "dc:description": "Année d’évaluation CDP."
+      },
+      {
+        "name": "armed_conflict_event",
+        "datatype": "integer",
+        "dc:description": "Présence de violence étatique, localisée dans le pays, liée à un conflit actif UCDP/PRIO. 1 = présence documentée. 0 = absence documentée. Vide = donnée indisponible. Unité de référence 0 / 1."
+      },
+      {
+        "name": "civil_unrest_event",
+        "datatype": "integer",
+        "dc:description": "Manifestation ou émeute documentée au pays du siège. 1 = présence documentée. 0 = absence documentée. Vide = donnée indisponible. Unité de référence 0 / 1."
+      },
+      {
+        "name": "natural_disaster_event",
+        "datatype": "integer",
+        "dc:description": "Catastrophe non biologique ou alerte majeure documentée au pays du siège. 1 = présence documentée. 0 = absence documentée. Vide = donnée indisponible. Unité de référence 0 / 1."
+      },
+      {
+        "name": "epidemic_event",
+        "datatype": "integer",
+        "dc:description": "Activité épidémique documentée par une source sanitaire au pays du siège. 1 = présence documentée. 0 = absence documentée. Vide = donnée indisponible. Unité de référence 0 / 1."
+      },
+      {
+        "name": "recession_event",
+        "datatype": "integer",
+        "dc:description": "Contraction annuelle du PIB réel au pays du siège. 1 = présence documentée. 0 = absence documentée. Vide = donnée indisponible. Unité de référence 0 / 1."
+      },
+      {
+        "name": "nox_tonnes",
+        "datatype": "decimal",
+        "dc:description": "Oxydes d’azote émis dans l’air, selon le périmètre de la source. Unité de référence tonnes."
+      },
+      {
+        "name": "sox_tonnes",
+        "datatype": "decimal",
+        "dc:description": "Oxydes de soufre émis dans l’air, selon le périmètre de la source. Unité de référence tonnes."
+      },
+      {
+        "name": "so2_tonnes",
+        "datatype": "decimal",
+        "dc:description": "Dioxyde de soufre émis dans l’air, selon le périmètre de la source. Unité de référence tonnes."
+      },
+      {
+        "name": "voc_tonnes",
+        "datatype": "decimal",
+        "dc:description": "Composés organiques volatils émis dans l’air, selon le périmètre de la source. Unité de référence tonnes."
+      },
+      {
+        "name": "particulate_matter_tonnes",
+        "datatype": "decimal",
+        "dc:description": "Masse de particules dans l’air telle que déclarée. Les tailles de particules et périmètres dépendent de la source. Unité de référence tonnes."
+      },
+      {
+        "name": "carbon_monoxide_tonnes",
+        "datatype": "decimal",
+        "dc:description": "Monoxyde de carbone émis dans l’air, selon le périmètre de la source. Unité de référence tonnes."
+      },
+      {
+        "name": "brent_benchmark_usd_per_bbl",
+        "datatype": "decimal",
+        "dc:description": "Prix spot Brent moyen en USD par baril de brut, série EIA RBRTE. Unité de référence USD / bbl."
+      },
+      {
+        "name": "upstream_revenue_brent_proxy_usd",
+        "datatype": "decimal",
+        "dc:description": "Valeur de production en USD. Production en boe × prix Brent annuel par baril, appliqué à chaque boe. Unité de référence USD."
+      },
+      {
+        "name": "emissions_intensity_brent_proxy_tco2e_per_musd",
+        "datatype": "decimal",
+        "dc:description": "(Scope 1 + Scope 2 location-based) / (valeur de production au prix Brent / 1 000 000), en t CO₂e par million USD. Unité de référence tCO₂e / M USD."
+      },
+      {
+        "name": "scope_1_share_pct",
+        "datatype": "decimal",
+        "dc:description": "Part du Scope 1 dans la somme des trois scopes déclarés. Unité de référence %."
+      },
+      {
+        "name": "scope_2_share_pct",
+        "datatype": "decimal",
+        "dc:description": "Part du Scope 2 dans la somme des trois scopes déclarés. Unité de référence %."
+      },
+      {
+        "name": "scope_3_share_pct",
+        "datatype": "decimal",
+        "dc:description": "Part du Scope 3 dans la somme des trois scopes déclarés. Unité de référence %."
+      },
+      {
+        "name": "country_name",
+        "datatype": "string",
+        "dc:description": "Libellé du pays du siège de référence."
+      },
+      {
+        "name": "currency",
+        "datatype": "string",
+        "dc:description": "Devise commune ISO 4217 des montants normalisés."
+      },
+      {
+        "name": "native_currency",
+        "datatype": "string",
+        "dc:description": "Devise ISO 4217 telle qu’enregistrée dans le jeu de comptes choisi."
+      },
+      {
+        "name": "fx_lcu_per_usd",
+        "datatype": "decimal",
+        "dc:description": "Unités de devise d’origine par dollar USD. Taux moyen annuel retenu dans la source ou dans la fusion. Voir la provenance. Unité de référence devise d’origine / USD."
+      },
+      {
+        "name": "financial_period_start",
+        "datatype": "date",
+        "dc:description": "Date de début lorsque fournie."
+      },
+      {
+        "name": "financial_period_end",
+        "datatype": "date",
+        "dc:description": "Date de clôture lorsque fournie."
+      },
+      {
+        "name": "revenue_native",
+        "datatype": "decimal",
+        "dc:description": "Chiffre d’affaires annuel dans la devise source. Unité de référence devise d’origine (unité)."
+      },
+      {
+        "name": "net_income_native",
+        "datatype": "decimal",
+        "dc:description": "Résultat net annuel dans la devise source. Unité de référence devise d’origine (unité)."
+      },
+      {
+        "name": "total_assets_native",
+        "datatype": "decimal",
+        "dc:description": "Actifs de clôture dans la devise source. Unité de référence devise d’origine (unité)."
+      },
+      {
+        "name": "assets_opening_native",
+        "datatype": "decimal",
+        "dc:description": "Actifs au début de l’exercice dans la devise source. Unité de référence devise d’origine (unité)."
+      },
+      {
+        "name": "assets_opening_usd",
+        "datatype": "decimal",
+        "dc:description": "Actifs au début de l’exercice au même taux annuel que la clôture. Unité de référence USD courants."
+      },
+      {
+        "name": "real_gdp_growth_pct",
+        "datatype": "decimal",
+        "dc:description": "Variation annuelle du PIB réel au pays du siège. Unité de référence %."
+      },
+      {
+        "name": "scope_2_method",
+        "datatype": "string",
+        "dc:description": "Méthode et provenance de la colonne scope_2_emissions fondée sur la localisation."
+      },
+      {
+        "name": "scope_3_categories_reported",
+        "datatype": "string",
+        "dc:description": "Catégories du Scope 3 agrégé lorsqu’énumérées, encodées comme tableau JSON."
+      },
+      {
+        "name": "nmvoc_tonnes",
+        "datatype": "decimal",
+        "dc:description": "Tonnes de composés organiques volatils hors méthane. Unité de référence tonnes."
+      },
+      {
+        "name": "methane_tonnes",
+        "datatype": "decimal",
+        "dc:description": "Masse déclarée en tonnes de CH₄. Périmètre précisé dans la provenance. Unité de référence tonnes."
+      },
+      {
+        "name": "boundary_note",
+        "datatype": "string",
+        "dc:description": "Périmètre opérationnel des données Scope 1/2 et production."
+      },
+      {
+        "name": "matched_subset",
+        "datatype": "boolean",
+        "dc:description": "Indicateur de sous-ensemble issu du codage de recherche. Consulter boundary_note pour connaître le périmètre de chaque observation et utiliser source_group pour sélectionner l’échantillon."
+      },
+      {
+        "name": "financial_basis",
+        "datatype": "string",
+        "dc:description": "Nature des comptes et périmètre financier, avec les limites connues."
+      },
+      {
+        "name": "company_name_reported",
+        "datatype": "string",
+        "dc:description": "Nom saisi dans le fichier de départ."
+      },
+      {
+        "name": "sector_reported",
+        "datatype": "string",
+        "dc:description": "Secteur ou description saisis dans le fichier de départ."
+      },
+      {
+        "name": "scope_3_coverage",
+        "datatype": "string",
+        "dc:description": "Couverture du Scope 3 et limites connues. ‘Catégorie 11’ et ‘sous-total partiel’ ne représentent pas un inventaire exhaustif."
+      },
+      {
+        "name": "rating_as_submitted",
+        "datatype": "string",
+        "dc:description": "Libellé du score tel que transmis. L’année de l’observation n’établit pas l’année d’évaluation."
+      },
+      {
+        "name": "scope_1_share_reported_pct",
+        "datatype": "decimal",
+        "dc:description": "Part Scope 1 transmise dans le classeur de l’équipe, sur son périmètre et avec son calcul d’origine. Unité de référence %."
+      },
+      {
+        "name": "scope_2_share_reported_pct",
+        "datatype": "decimal",
+        "dc:description": "Part Scope 2 transmise dans le classeur de l’équipe, sur son périmètre et avec sa méthode d’origine. Unité de référence %."
+      },
+      {
+        "name": "scope_3_share_reported_pct",
+        "datatype": "decimal",
+        "dc:description": "Part Scope 3 transmise dans le classeur de l’équipe. Peut porter sur un sous-total. Unité de référence %."
+      },
+      {
+        "name": "event_note_reported",
+        "datatype": "string",
+        "dc:description": "Commentaire d’origine. Contexte ou effet possible mentionné par l’équipe."
+      },
+      {
+        "name": "company_id",
+        "datatype": "string",
+        "dc:description": "Identifiant stable de l’entité dans ce projet. company_id et year forment la clé unique.",
+        "required": true
+      },
+      {
+        "name": "source_file",
+        "datatype": "string",
+        "dc:description": "Nom du fichier de départ."
+      },
+      {
+        "name": "source_location",
+        "datatype": "string",
+        "dc:description": "Feuille et ligne Excel, ligne CSV ou emplacement dans la source publiée."
+      },
+      {
+        "name": "data_source",
+        "datatype": "string",
+        "dc:description": "Références synthétiques de la ligne. Les liens détaillés et les corrections figurent dans la section provenance de metadata.csv."
+      },
+      {
+        "name": "notes",
+        "datatype": "string",
+        "dc:description": "Limites de l’observation, corrections et précisions sur les ratios."
+      }
+    ]
+  }
+}

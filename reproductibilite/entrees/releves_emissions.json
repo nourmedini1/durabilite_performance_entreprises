@@ -1,0 +1,832 @@
+[
+  {
+    "company_name": "Ford Motor",
+    "year": 2024,
+    "field": "scope_1_emissions",
+    "value": 921000,
+    "unit": "tCO₂e",
+    "source_url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf#page=52",
+    "locator": "2026 Sustainability Statements, p. 52, 2024",
+    "note": "Comparatif 2024 retraité publié en 2026. Périmètre du groupe comptable consolidé."
+  },
+  {
+    "company_name": "Ford Motor",
+    "year": 2024,
+    "field": "scope_2_emissions",
+    "value": 2174000,
+    "unit": "tCO₂e",
+    "source_url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf#page=53",
+    "locator": "2026 Sustainability Statements, p. 53, 2024",
+    "note": "Comparatif 2024 retraité publié en 2026. Périmètre du groupe comptable consolidé."
+  },
+  {
+    "company_name": "Ford Motor",
+    "year": 2024,
+    "field": "scope_2_market_tco2e",
+    "value": 1281000,
+    "unit": "tCO₂e",
+    "source_url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf#page=53",
+    "locator": "2026 Sustainability Statements, p. 53, 2024",
+    "note": "Comparatif 2024 retraité publié en 2026. Périmètre du groupe comptable consolidé."
+  },
+  {
+    "company_name": "Ford Motor",
+    "year": 2024,
+    "field": "scope_2_method",
+    "value": "location_based_explicit",
+    "unit": "",
+    "source_url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf#page=53",
+    "locator": "2026 Sustainability Statements, p. 53, 2024",
+    "note": "Comparatif 2024 retraité publié en 2026. Périmètre du groupe comptable consolidé."
+  },
+  {
+    "company_name": "Ford Motor",
+    "year": 2024,
+    "field": "scope_3_emissions",
+    "value": 354140000,
+    "unit": "tCO₂e",
+    "source_url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf#page=54",
+    "locator": "2026 Sustainability Statements, p. 54, 2024",
+    "note": "Comparatif 2024 retraité. Quatre catégories significatives déclarées : 1, 4, 11 et 15."
+  },
+  {
+    "company_name": "Ford Motor",
+    "year": 2024,
+    "field": "scope_3_categories_reported",
+    "value": "[1,4,11,15]",
+    "unit": "",
+    "source_url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf#page=54",
+    "locator": "2026 Sustainability Statements, p. 54, 2024",
+    "note": "Comparatif 2024 retraité. Quatre catégories significatives déclarées : 1, 4, 11 et 15."
+  },
+  {
+    "company_name": "Ford Motor",
+    "year": 2024,
+    "field": "scope_3_coverage",
+    "value": "Comparatif 2024 retraité. Quatre catégories significatives déclarées : 1, 4, 11 et 15.",
+    "unit": "",
+    "source_url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf#page=54",
+    "locator": "2026 Sustainability Statements, p. 54, 2024",
+    "note": "Comparatif 2024 retraité. Quatre catégories significatives déclarées : 1, 4, 11 et 15."
+  },
+  {
+    "company_name": "Ford Motor",
+    "year": 2024,
+    "field": "boundary_note",
+    "value": "Comparatif 2024 retraité publié en 2026. Périmètre du groupe comptable consolidé. Scope 2 par localisation et par marché. Scope 3 partiel couvrant quatre catégories significatives.",
+    "unit": "",
+    "source_url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf#page=54",
+    "locator": "2026 Sustainability Statements, pp. 52–54, 2024",
+    "note": "Comparatif 2024 retraité publié en 2026. Périmètre du groupe comptable consolidé."
+  },
+  {
+    "company_name": "Ford Motor",
+    "year": 2025,
+    "field": "scope_3_coverage",
+    "value": "Inventaire 2025 de quatre catégories significatives : 1, 4, 11 et 15.",
+    "unit": "",
+    "source_url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf#page=54",
+    "locator": "2026 Sustainability Statements, p. 54, 2025",
+    "note": "Inventaire 2025 de quatre catégories significatives : 1, 4, 11 et 15."
+  },
+  {
+    "company_name": "Ford Motor",
+    "year": 2024,
+    "field": "emissions_intensity",
+    "value": 16.730362770483207,
+    "unit": "tCO₂e/MUSD",
+    "source_url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf#page=53",
+    "locator": "2026 Sustainability Statements, pp. 51–53, 2024",
+    "note": "Calcul : (Scope 1 retraité + Scope 2 retraité par localisation) / chiffre d’affaires consolidé 2024 en MUSD."
+  },
+  {
+    "company_name": "Ford Motor",
+    "year": 2024,
+    "field": "emissions_intensity_indicative_tco2e_per_musd",
+    "value": 11.903153092279167,
+    "unit": "tCO₂e/MUSD",
+    "source_url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf#page=53",
+    "locator": "2026 Sustainability Statements, pp. 51–53, 2024",
+    "note": "Calcul : (Scope 1 retraité + Scope 2 retraité par marché) / chiffre d’affaires consolidé 2024 en MUSD."
+  },
+  {
+    "company_name": "Unilever Indonesia Tbk",
+    "year": 2024,
+    "field": "boundary_note",
+    "value": "Le tableau 2024 affiche un tiret pour le Scope 2 et 10 960,41 tCO₂e pour le Scope 1 et le total. La réduction liée aux certificats I-REC figure p. 188. Le Scope 2 selon la localisation ne figure pas dans le rapport.",
+    "unit": "",
+    "source_url": "https://www.unilever.co.id/files/indonesia-sustainability-report-2024.pdf#page=192",
+    "locator": "Sustainability Report 2024, pp. 186–190, GRI 305",
+    "note": "Le tableau 2024 affiche un tiret pour le Scope 2 et 10 960,41 tCO₂e pour le Scope 1 et le total. La réduction liée aux certificats I-REC figure p. 188. Le Scope 2 selon la localisation ne figure pas dans le rapport."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2021,
+    "field": "scope_3_emissions",
+    "value": 1900000,
+    "unit": "tCO₂e",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=71",
+    "locator": "Annual Report 2023, p. 70, Scope 3 emissions, operated sites",
+    "note": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2021,
+    "field": "scope_3_categories_reported",
+    "value": "[1,2,3,4,5,6,7,9,10,11]",
+    "unit": "",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=71",
+    "locator": "Annual Report 2023, p. 70, Scope 3 emissions, operated sites",
+    "note": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2021,
+    "field": "scope_3_coverage",
+    "value": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables.",
+    "unit": "",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=71",
+    "locator": "Annual Report 2023, p. 70, Scope 3 emissions, operated sites",
+    "note": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2021,
+    "field": "scope_2_market_tco2e",
+    "value": 0,
+    "unit": "tCO₂e",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=70",
+    "locator": "Annual Report 2023, p. 69, GHG emissions – operated sites",
+    "note": "Zéro selon la méthode de marché, publié pour les sites opérés après prise en compte des certificats énergétiques."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2022,
+    "field": "scope_3_emissions",
+    "value": 2400000,
+    "unit": "tCO₂e",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=71",
+    "locator": "Annual Report 2023, p. 70, Scope 3 emissions, operated sites",
+    "note": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2022,
+    "field": "scope_3_categories_reported",
+    "value": "[1,2,3,4,5,6,7,9,10,11]",
+    "unit": "",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=71",
+    "locator": "Annual Report 2023, p. 70, Scope 3 emissions, operated sites",
+    "note": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2022,
+    "field": "scope_3_coverage",
+    "value": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables.",
+    "unit": "",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=71",
+    "locator": "Annual Report 2023, p. 70, Scope 3 emissions, operated sites",
+    "note": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2022,
+    "field": "scope_2_market_tco2e",
+    "value": 0,
+    "unit": "tCO₂e",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=70",
+    "locator": "Annual Report 2023, p. 69, GHG emissions – operated sites",
+    "note": "Zéro selon la méthode de marché, publié pour les sites opérés après prise en compte des certificats énergétiques."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2023,
+    "field": "scope_3_categories_reported",
+    "value": "[1,2,3,4,5,6,7,9,10,11]",
+    "unit": "",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=71",
+    "locator": "Annual Report 2023, p. 70, Scope 3 emissions, operated sites",
+    "note": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2023,
+    "field": "scope_3_coverage",
+    "value": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables.",
+    "unit": "",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=71",
+    "locator": "Annual Report 2023, p. 70, Scope 3 emissions, operated sites",
+    "note": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2023,
+    "field": "scope_2_market_tco2e",
+    "value": 0,
+    "unit": "tCO₂e",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=70",
+    "locator": "Annual Report 2023, p. 69, GHG emissions – operated sites",
+    "note": "Zéro selon la méthode de marché, publié pour les sites opérés après prise en compte des certificats énergétiques."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2024,
+    "field": "scope_3_emissions",
+    "value": 21500000,
+    "unit": "tCO₂e",
+    "source_url": "https://www.energean.com/media/6306/annual-report-2025.pdf#page=43",
+    "locator": "Annual Report 2025, p. 41, Scope 3 emissions, operated",
+    "note": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables. Comparatif 2024 retraité après correction de la catégorie 11."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2024,
+    "field": "scope_3_categories_reported",
+    "value": "[1,2,3,4,5,6,7,9,10,11]",
+    "unit": "",
+    "source_url": "https://www.energean.com/media/6306/annual-report-2025.pdf#page=43",
+    "locator": "Annual Report 2025, p. 41, Scope 3 emissions, operated",
+    "note": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables. Comparatif 2024 retraité après correction de la catégorie 11."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2024,
+    "field": "scope_3_coverage",
+    "value": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables. Comparatif 2024 retraité après correction de la catégorie 11.",
+    "unit": "",
+    "source_url": "https://www.energean.com/media/6306/annual-report-2025.pdf#page=43",
+    "locator": "Annual Report 2025, p. 41, Scope 3 emissions, operated",
+    "note": "Inventaire des sites opérés. Dix catégories chiffrées, certaines arrondies à zéro, et cinq déclarées non applicables. Comparatif 2024 retraité après correction de la catégorie 11."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2024,
+    "field": "scope_2_market_tco2e",
+    "value": 0,
+    "unit": "tCO₂e",
+    "source_url": "https://www.energean.com/media/6306/annual-report-2025.pdf#page=41",
+    "locator": "Annual Report 2025, p. 39, item O",
+    "note": "Zéro selon la méthode de marché, publié pour les sites opérés après prise en compte des certificats énergétiques."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2021,
+    "field": "nox_tonnes",
+    "value": 233.8,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=72",
+    "locator": "Annual Report 2023, p. 71, Other air emissions – operated sites",
+    "note": "Masse de polluant publiée pour les sites opérés."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2021,
+    "field": "so2_tonnes",
+    "value": 711.8,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=72",
+    "locator": "Annual Report 2023, p. 71, Other air emissions – operated sites",
+    "note": "Masse de polluant publiée pour les sites opérés."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2021,
+    "field": "voc_tonnes",
+    "value": 9,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=72",
+    "locator": "Annual Report 2023, p. 71, Other air emissions – operated sites",
+    "note": "Masse de polluant publiée pour les sites opérés."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2022,
+    "field": "nox_tonnes",
+    "value": 365.1,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=72",
+    "locator": "Annual Report 2023, p. 71, Other air emissions – operated sites",
+    "note": "Masse de polluant publiée pour les sites opérés."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2022,
+    "field": "so2_tonnes",
+    "value": 111.4,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=72",
+    "locator": "Annual Report 2023, p. 71, Other air emissions – operated sites",
+    "note": "Masse de polluant publiée pour les sites opérés."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2022,
+    "field": "voc_tonnes",
+    "value": 14,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=72",
+    "locator": "Annual Report 2023, p. 71, Other air emissions – operated sites",
+    "note": "Masse de polluant publiée pour les sites opérés."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2023,
+    "field": "so2_tonnes",
+    "value": 1214.5,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/5794/2023-annual-report.pdf#page=72",
+    "locator": "Annual Report 2023, p. 71, Other air emissions – operated sites",
+    "note": "Masse de polluant publiée pour les sites opérés."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2024,
+    "field": "nox_tonnes",
+    "value": 425,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/6306/annual-report-2025.pdf#page=44",
+    "locator": "Annual Report 2025, p. 42, ESG Review, operated share, 2024",
+    "note": "Masse de polluant publiée pour les sites opérés."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2024,
+    "field": "so2_tonnes",
+    "value": 1942,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/6306/annual-report-2025.pdf#page=44",
+    "locator": "Annual Report 2025, p. 42, ESG Review, operated share, 2024",
+    "note": "Masse de polluant publiée pour les sites opérés."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2024,
+    "field": "voc_tonnes",
+    "value": 729,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/6306/annual-report-2025.pdf#page=44",
+    "locator": "Annual Report 2025, p. 42, ESG Review, operated share, 2024",
+    "note": "Masse de polluant publiée pour les sites opérés."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2022,
+    "field": "particulate_matter_tonnes",
+    "value": 12,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/6040/energean-sustainability-report-2024.pdf#page=72",
+    "locator": "Sustainability Report 2024, p. 72, GRI 305-7",
+    "note": "Sous-ensemble de particules : suie PM₁₀."
+  },
+  {
+    "company_name": "Energean",
+    "year": 2024,
+    "field": "particulate_matter_tonnes",
+    "value": 15,
+    "unit": "t",
+    "source_url": "https://www.energean.com/media/6040/energean-sustainability-report-2024.pdf#page=72",
+    "locator": "Sustainability Report 2024, p. 72, GRI 305-7",
+    "note": "Suie PM₁₀ dans le tableau des indicateurs GRI 305-7. En 2024, le tableau p. 46 donne 14 t, contre 15 t dans le tableau des indicateurs."
+  },
+  {
+    "company_name": "Aker BP",
+    "year": 2021,
+    "field": "scope_3_emissions",
+    "value": 43687371,
+    "unit": "tCO₂e",
+    "source_url": "https://akerbp.com/wp-content/uploads/2022/06/2022-aker-bp-cdp-2022-climate-change-questionnaire.pdf#page=71",
+    "locator": "CDP Climate Change Questionnaire 2022, C6.5, exercice 2021",
+    "note": "Somme des neuf catégories chiffrées dans la réponse CDP d’origine, sur le périmètre Aker BP avant l’acquisition des actifs Lundin. La catégorie 11 utilise la valeur brute déclarée dans ce questionnaire."
+  },
+  {
+    "company_name": "Aker BP",
+    "year": 2021,
+    "field": "scope_3_categories_reported",
+    "value": "[1,2,3,4,5,6,7,9,11]",
+    "unit": "",
+    "source_url": "https://akerbp.com/wp-content/uploads/2022/06/2022-aker-bp-cdp-2022-climate-change-questionnaire.pdf#page=71",
+    "locator": "CDP Climate Change Questionnaire 2022, C6.5, exercice 2021",
+    "note": "Somme des neuf catégories chiffrées dans la réponse CDP d’origine, sur le périmètre Aker BP avant l’acquisition des actifs Lundin. La catégorie 11 utilise la valeur brute déclarée dans ce questionnaire."
+  },
+  {
+    "company_name": "Aker BP",
+    "year": 2021,
+    "field": "scope_3_coverage",
+    "value": "Somme des neuf catégories chiffrées dans la réponse CDP d’origine, sur le périmètre Aker BP avant l’acquisition des actifs Lundin. La catégorie 11 utilise la valeur brute déclarée dans ce questionnaire.",
+    "unit": "",
+    "source_url": "https://akerbp.com/wp-content/uploads/2022/06/2022-aker-bp-cdp-2022-climate-change-questionnaire.pdf#page=71",
+    "locator": "CDP Climate Change Questionnaire 2022, C6.5, exercice 2021",
+    "note": "Somme des neuf catégories chiffrées dans la réponse CDP d’origine, sur le périmètre Aker BP avant l’acquisition des actifs Lundin. La catégorie 11 utilise la valeur brute déclarée dans ce questionnaire."
+  },
+  {
+    "company_name": "Aker BP",
+    "year": 2021,
+    "field": "scope_2_market_tco2e",
+    "value": 259250,
+    "unit": "tCO₂e",
+    "source_url": "https://akerbp.com/wp-content/uploads/2022/06/2022-aker-bp-cdp-2022-climate-change-questionnaire.pdf#page=69",
+    "locator": "CDP Climate Change Questionnaire 2022, C6.3, exercice 2021",
+    "note": "Scope 2 par marché, périmètre déclaré avant l’acquisition des actifs Lundin."
+  },
+  {
+    "company_name": "Aker BP",
+    "year": 2022,
+    "field": "scope_3_emissions",
+    "value": 63053582,
+    "unit": "tCO₂e",
+    "source_url": "https://akerbp.com/wp-content/uploads/2023/07/aker-bp-cdp-response-2023-1.pdf#page=87",
+    "locator": "CDP Climate Change Questionnaire 2023, C6.5, exercice 2022",
+    "note": "Somme des dix catégories chiffrées dans le questionnaire CDP qui fournit les mêmes Scopes 1 et 2 que la ligne. Les catégories 10 et 11 suivent la quote-part des ventes."
+  },
+  {
+    "company_name": "Aker BP",
+    "year": 2022,
+    "field": "scope_3_categories_reported",
+    "value": "[1,2,3,4,5,6,7,9,10,11]",
+    "unit": "",
+    "source_url": "https://akerbp.com/wp-content/uploads/2023/07/aker-bp-cdp-response-2023-1.pdf#page=87",
+    "locator": "CDP Climate Change Questionnaire 2023, C6.5, exercice 2022",
+    "note": "Somme des dix catégories chiffrées dans le questionnaire CDP qui fournit les mêmes Scopes 1 et 2 que la ligne. Les catégories 10 et 11 suivent la quote-part des ventes."
+  },
+  {
+    "company_name": "Aker BP",
+    "year": 2022,
+    "field": "scope_3_coverage",
+    "value": "Somme des dix catégories chiffrées dans le questionnaire CDP qui fournit les mêmes Scopes 1 et 2 que la ligne. Les catégories 10 et 11 suivent la quote-part des ventes.",
+    "unit": "",
+    "source_url": "https://akerbp.com/wp-content/uploads/2023/07/aker-bp-cdp-response-2023-1.pdf#page=87",
+    "locator": "CDP Climate Change Questionnaire 2023, C6.5, exercice 2022",
+    "note": "Somme des dix catégories chiffrées dans le questionnaire CDP qui fournit les mêmes Scopes 1 et 2 que la ligne. Les catégories 10 et 11 suivent la quote-part des ventes."
+  },
+  {
+    "company_name": "Aker BP",
+    "year": 2022,
+    "field": "scope_2_market_tco2e",
+    "value": 168943,
+    "unit": "tCO₂e",
+    "source_url": "https://akerbp.com/wp-content/uploads/2023/07/aker-bp-cdp-response-2023-1.pdf#page=84",
+    "locator": "CDP Climate Change Questionnaire 2023, C6.3, exercice 2022",
+    "note": "Scope 2 par marché, avec les mêmes Scopes 1 et 2 par localisation que la ligne."
+  },
+  {
+    "company_name": "GeoPark",
+    "year": 2021,
+    "field": "scope_3_emissions",
+    "value": 5404960,
+    "unit": "tCO₂e",
+    "source_url": "https://www.geo-park.com/wp-content/uploads/2024/06/2023-SPEED-Sustainability-Report.pdf#page=66",
+    "locator": "2023 SPEED/Sustainability Report, p. 66, GHG Emissions, 2021",
+    "note": "Somme des sous-totaux publiés pour la Colombie, le Chili et l’Équateur, à l’exclusion de l’Argentine et des bureaux. Même périmètre géographique que la ligne. Le rapport 2023 donne 21 t pour l’Équateur, en accord avec le détail Espejo et le total 2021 du rapport 2024 à l’arrondi près."
+  },
+  {
+    "company_name": "GeoPark",
+    "year": 2021,
+    "field": "scope_3_coverage",
+    "value": "Somme des sous-totaux publiés pour la Colombie, le Chili et l’Équateur, à l’exclusion de l’Argentine et des bureaux. Même périmètre géographique que la ligne. Le rapport 2023 donne 21 t pour l’Équateur, en accord avec le détail Espejo et le total 2021 du rapport 2024 à l’arrondi près.",
+    "unit": "",
+    "source_url": "https://www.geo-park.com/wp-content/uploads/2024/06/2023-SPEED-Sustainability-Report.pdf#page=66",
+    "locator": "2023 SPEED/Sustainability Report, p. 66, GHG Emissions, 2021",
+    "note": "Somme des sous-totaux publiés pour la Colombie, le Chili et l’Équateur, à l’exclusion de l’Argentine et des bureaux. Même périmètre géographique que la ligne. Le rapport 2023 donne 21 t pour l’Équateur, en accord avec le détail Espejo et le total 2021 du rapport 2024 à l’arrondi près."
+  },
+  {
+    "company_name": "GeoPark",
+    "year": 2022,
+    "field": "scope_3_emissions",
+    "value": 5740933,
+    "unit": "tCO₂e",
+    "source_url": "https://www.geo-park.com/wp-content/uploads/2025/05/2024-SPEED-Sustainability-Report.pdf#page=75",
+    "locator": "2024 SPEED/Sustainability Report, pp. 75–76, Indirect GHG emissions by country and source",
+    "note": "Somme des sous-totaux publiés pour la Colombie, le Chili et l’Équateur, à l’exclusion de l’Argentine et des bureaux. Même périmètre géographique que la ligne. Les catégories sont déclarées au niveau du groupe et incluent également les carburants de tiers."
+  },
+  {
+    "company_name": "GeoPark",
+    "year": 2022,
+    "field": "scope_3_categories_reported",
+    "value": "[1,4,5,6,9,10,11]",
+    "unit": "",
+    "source_url": "https://www.geo-park.com/wp-content/uploads/2025/05/2024-SPEED-Sustainability-Report.pdf#page=75",
+    "locator": "2024 SPEED/Sustainability Report, pp. 75–76, Indirect GHG emissions by country and source",
+    "note": "Somme des sous-totaux publiés pour la Colombie, le Chili et l’Équateur, à l’exclusion de l’Argentine et des bureaux. Même périmètre géographique que la ligne. Les catégories sont déclarées au niveau du groupe et incluent également les carburants de tiers."
+  },
+  {
+    "company_name": "GeoPark",
+    "year": 2022,
+    "field": "scope_3_coverage",
+    "value": "Somme des sous-totaux publiés pour la Colombie, le Chili et l’Équateur, à l’exclusion de l’Argentine et des bureaux. Même périmètre géographique que la ligne. Les catégories sont déclarées au niveau du groupe et incluent également les carburants de tiers.",
+    "unit": "",
+    "source_url": "https://www.geo-park.com/wp-content/uploads/2025/05/2024-SPEED-Sustainability-Report.pdf#page=75",
+    "locator": "2024 SPEED/Sustainability Report, pp. 75–76, Indirect GHG emissions by country and source",
+    "note": "Somme des sous-totaux publiés pour la Colombie, le Chili et l’Équateur, à l’exclusion de l’Argentine et des bureaux. Même périmètre géographique que la ligne. Les catégories sont déclarées au niveau du groupe et incluent également les carburants de tiers."
+  },
+  {
+    "company_name": "GeoPark",
+    "year": 2024,
+    "field": "scope_3_emissions",
+    "value": 4358008.9,
+    "unit": "tCO₂e",
+    "source_url": "https://www.geo-park.com/wp-content/uploads/2025/05/2024-SPEED-Sustainability-Report.pdf#page=76",
+    "locator": "2024 SPEED/Sustainability Report, p. 76, Indirect GHG emissions by source",
+    "note": "Total publié dans le tableau de l’inventaire par source, converti de kg à tonnes. Bureaux inclus. Les carburants de tiers sont présentés séparément des catégories numérotées."
+  },
+  {
+    "company_name": "GeoPark",
+    "year": 2024,
+    "field": "scope_3_categories_reported",
+    "value": "[1,4,5,6,9,10,11]",
+    "unit": "",
+    "source_url": "https://www.geo-park.com/wp-content/uploads/2025/05/2024-SPEED-Sustainability-Report.pdf#page=76",
+    "locator": "2024 SPEED/Sustainability Report, p. 76, Indirect GHG emissions by source",
+    "note": "Total publié dans le tableau de l’inventaire par source, converti de kg à tonnes. Bureaux inclus. Les carburants de tiers sont présentés séparément des catégories numérotées."
+  },
+  {
+    "company_name": "GeoPark",
+    "year": 2024,
+    "field": "scope_3_coverage",
+    "value": "Total publié dans le tableau de l’inventaire par source, converti de kg à tonnes. Bureaux inclus. Les carburants de tiers sont présentés séparément des catégories numérotées.",
+    "unit": "",
+    "source_url": "https://www.geo-park.com/wp-content/uploads/2025/05/2024-SPEED-Sustainability-Report.pdf#page=76",
+    "locator": "2024 SPEED/Sustainability Report, p. 76, Indirect GHG emissions by source",
+    "note": "Total publié dans le tableau de l’inventaire par source, converti de kg à tonnes. Bureaux inclus. Les carburants de tiers sont présentés séparément des catégories numérotées."
+  },
+  {
+    "company_name": "Serica Energy",
+    "year": 2024,
+    "field": "scope_3_emissions",
+    "value": 5215623,
+    "unit": "tCO₂e",
+    "source_url": "https://www.serica-energy.com/downloads/ESG/Appendix-5-Key-statistics-databook.pdf#page=1",
+    "locator": "Environmental, Social and Governance Report 2024, Appendix 5, p. 1",
+    "note": "Total déclaré. Les participations non opérées figurent au Scope 3 en catégorie 15. Première déclaration de la catégorie 11 en 2024."
+  },
+  {
+    "company_name": "Serica Energy",
+    "year": 2024,
+    "field": "scope_3_categories_reported",
+    "value": "[1,4,11,15]",
+    "unit": "",
+    "source_url": "https://www.serica-energy.com/downloads/ESG/Appendix-5-Key-statistics-databook.pdf#page=1",
+    "locator": "Environmental, Social and Governance Report 2024, Appendix 5, p. 1",
+    "note": "Total déclaré. Les participations non opérées figurent au Scope 3 en catégorie 15. Première déclaration de la catégorie 11 en 2024."
+  },
+  {
+    "company_name": "Serica Energy",
+    "year": 2024,
+    "field": "scope_3_coverage",
+    "value": "Total déclaré. Les participations non opérées figurent au Scope 3 en catégorie 15. Première déclaration de la catégorie 11 en 2024.",
+    "unit": "",
+    "source_url": "https://www.serica-energy.com/downloads/ESG/Appendix-5-Key-statistics-databook.pdf#page=1",
+    "locator": "Environmental, Social and Governance Report 2024, Appendix 5, p. 1",
+    "note": "Total déclaré. Les participations non opérées figurent au Scope 3 en catégorie 15. Première déclaration de la catégorie 11 en 2024."
+  },
+  {
+    "company_name": "Serica Energy",
+    "year": 2024,
+    "field": "methane_tonnes",
+    "value": 235,
+    "unit": "t",
+    "source_url": "https://www.serica-energy.com/media/z5ybowhl/2025-esg-reporting-supporting-information.pdf#page=41",
+    "locator": "2025 ESG Reporting Supporting Information, p. 41, Key statistics, fiscal 2024",
+    "note": "Total publié de méthane en masse. Le tableau confirme les émissions de Scope 1 et de Scope 2 par localisation de la ligne."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2024,
+    "field": "scope_3_emissions",
+    "value": 24971600.2,
+    "unit": "tCO₂e",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf#page=27",
+    "locator": "2024 Limited Assurance Report, p. 22, GRI 305-3, Oil & Gas",
+    "note": "Total publié des trois catégories Oil & Gas, sous contrôle opérationnel. L’activité Power et la production d’Oman pour les catégories 10 et 11 sont exclues."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2024,
+    "field": "scope_3_categories_reported",
+    "value": "[3,10,11]",
+    "unit": "",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf#page=27",
+    "locator": "2024 Limited Assurance Report, p. 22, GRI 305-3, Oil & Gas",
+    "note": "Total publié des trois catégories Oil & Gas, sous contrôle opérationnel. L’activité Power et la production d’Oman pour les catégories 10 et 11 sont exclues."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2024,
+    "field": "scope_3_coverage",
+    "value": "Total publié des trois catégories Oil & Gas, sous contrôle opérationnel. L’activité Power et la production d’Oman pour les catégories 10 et 11 sont exclues.",
+    "unit": "",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf#page=27",
+    "locator": "2024 Limited Assurance Report, p. 22, GRI 305-3, Oil & Gas",
+    "note": "Total publié des trois catégories Oil & Gas, sous contrôle opérationnel. L’activité Power et la production d’Oman pour les catégories 10 et 11 sont exclues."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2024,
+    "field": "scope_2_market_tco2e",
+    "value": 60359.02,
+    "unit": "tCO₂e",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf#page=26",
+    "locator": "2024 Limited Assurance Report, p. 21, GRI 305-2, Oil & Gas",
+    "note": "Scope 2 par marché déclaré pour les actifs Oil & Gas, après prise en compte des certificats d’énergie renouvelable."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2021,
+    "field": "nox_tonnes",
+    "value": 3877.14,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2022/2021MedcoEnergiGRI_ENG.pdf#page=14",
+    "locator": "2021 GRI Performance Data, p. 138, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2021,
+    "field": "sox_tonnes",
+    "value": 331.93,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2022/2021MedcoEnergiGRI_ENG.pdf#page=14",
+    "locator": "2021 GRI Performance Data, p. 138, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2021,
+    "field": "voc_tonnes",
+    "value": 1512.73,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2022/2021MedcoEnergiGRI_ENG.pdf#page=14",
+    "locator": "2021 GRI Performance Data, p. 138, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2021,
+    "field": "particulate_matter_tonnes",
+    "value": 158.22,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2022/2021MedcoEnergiGRI_ENG.pdf#page=14",
+    "locator": "2021 GRI Performance Data, p. 138, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2022,
+    "field": "nox_tonnes",
+    "value": 5702.07,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/MEDC_GRI2024_ENG.pdf#page=22",
+    "locator": "2024 GRI Performance Data, p. 20, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2022,
+    "field": "sox_tonnes",
+    "value": 697.63,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/MEDC_GRI2024_ENG.pdf#page=22",
+    "locator": "2024 GRI Performance Data, p. 20, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2022,
+    "field": "voc_tonnes",
+    "value": 2032.69,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/MEDC_GRI2024_ENG.pdf#page=22",
+    "locator": "2024 GRI Performance Data, p. 20, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2022,
+    "field": "particulate_matter_tonnes",
+    "value": 246.03,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/MEDC_GRI2024_ENG.pdf#page=22",
+    "locator": "2024 GRI Performance Data, p. 20, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2024,
+    "field": "nox_tonnes",
+    "value": 5652.53,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/MEDC_GRI2024_ENG.pdf#page=22",
+    "locator": "2024 GRI Performance Data, p. 20, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2024,
+    "field": "sox_tonnes",
+    "value": 598.22,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/MEDC_GRI2024_ENG.pdf#page=22",
+    "locator": "2024 GRI Performance Data, p. 20, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2024,
+    "field": "voc_tonnes",
+    "value": 1214.47,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/MEDC_GRI2024_ENG.pdf#page=22",
+    "locator": "2024 GRI Performance Data, p. 20, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "MedcoEnergi",
+    "year": 2024,
+    "field": "particulate_matter_tonnes",
+    "value": 247.13,
+    "unit": "t",
+    "source_url": "https://www.medcoenergi.com/uploads/sreports/2024/MEDC_GRI2024_ENG.pdf#page=22",
+    "locator": "2024 GRI Performance Data, p. 20, GRI 305-7, Oil & Gas",
+    "note": "Masse de polluant publiée pour le secteur Oil & Gas dans le périmètre annuel du Scope 1."
+  },
+  {
+    "company_name": "DNO",
+    "year": 2024,
+    "field": "scope_3_emissions",
+    "value": 13990166,
+    "unit": "tCO₂e",
+    "source_url": "https://www.dno.no/media/ipsptwwx/2025-cdp.pdf#page=123",
+    "locator": "CDP Full Corporate Questionnaire 2025, question 7.8, exercice 2024",
+    "note": "Somme des douze catégories chiffrées dans la réponse CDP. La catégorie 15 couvre la quote-part des actifs non opérés. Le rapport annuel présente un autre total sous contrôle financier."
+  },
+  {
+    "company_name": "DNO",
+    "year": 2024,
+    "field": "scope_3_categories_reported",
+    "value": "[1,2,3,4,5,6,7,9,10,11,12,15]",
+    "unit": "",
+    "source_url": "https://www.dno.no/media/ipsptwwx/2025-cdp.pdf#page=123",
+    "locator": "CDP Full Corporate Questionnaire 2025, question 7.8, exercice 2024",
+    "note": "Somme des douze catégories chiffrées dans la réponse CDP. La catégorie 15 couvre la quote-part des actifs non opérés. Le rapport annuel présente un autre total sous contrôle financier."
+  },
+  {
+    "company_name": "DNO",
+    "year": 2024,
+    "field": "scope_3_coverage",
+    "value": "Somme des douze catégories chiffrées dans la réponse CDP. La catégorie 15 couvre la quote-part des actifs non opérés. Le rapport annuel présente un autre total sous contrôle financier.",
+    "unit": "",
+    "source_url": "https://www.dno.no/media/ipsptwwx/2025-cdp.pdf#page=123",
+    "locator": "CDP Full Corporate Questionnaire 2025, question 7.8, exercice 2024",
+    "note": "Somme des douze catégories chiffrées dans la réponse CDP. La catégorie 15 couvre la quote-part des actifs non opérés. Le rapport annuel présente un autre total sous contrôle financier."
+  },
+  {
+    "company_name": "DNO",
+    "year": 2024,
+    "field": "scope_2_market_tco2e",
+    "value": 950.6,
+    "unit": "tCO₂e",
+    "source_url": "https://www.dno.no/media/ipsptwwx/2025-cdp.pdf#page=155",
+    "locator": "CDP Full Corporate Questionnaire 2025, question 7.22, exercice 2024",
+    "note": "Scope 2 par marché du groupe comptable consolidé. Les valeurs S1 et S2 par localisation concordent."
+  },
+  {
+    "company_name": "DNO",
+    "year": 2024,
+    "field": "nox_tonnes",
+    "value": 2484,
+    "unit": "t",
+    "source_url": "https://www.dno.no/media/yl5esnu3/2024-annual-report.pdf#page=26",
+    "locator": "Annual Report and Accounts 2024, p. 26, Pollution of air",
+    "note": "Masse de polluant déclarée sous contrôle opérationnel."
+  },
+  {
+    "company_name": "DNO",
+    "year": 2024,
+    "field": "sox_tonnes",
+    "value": 1469,
+    "unit": "t",
+    "source_url": "https://www.dno.no/media/yl5esnu3/2024-annual-report.pdf#page=26",
+    "locator": "Annual Report and Accounts 2024, p. 26, Pollution of air",
+    "note": "Masse de polluant déclarée sous contrôle opérationnel."
+  },
+  {
+    "company_name": "DNO",
+    "year": 2024,
+    "field": "nmvoc_tonnes",
+    "value": 605,
+    "unit": "t",
+    "source_url": "https://www.dno.no/media/yl5esnu3/2024-annual-report.pdf#page=26",
+    "locator": "Annual Report and Accounts 2024, p. 26, Pollution of air",
+    "note": "Masse de polluant déclarée sous contrôle opérationnel."
+  },
+  {
+    "company_name": "DNO",
+    "year": 2024,
+    "field": "particulate_matter_tonnes",
+    "value": 93,
+    "unit": "t",
+    "source_url": "https://www.dno.no/media/yl5esnu3/2024-annual-report.pdf#page=26",
+    "locator": "Annual Report and Accounts 2024, p. 26, Pollution of air",
+    "note": "Masse de polluant déclarée sous contrôle opérationnel."
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "company_name": "Tourmaline Oil",
+    "official_name": "Tourmaline Oil Corp",
+    "country": "CAN",
+    "status": "sensitivity",
+    "note": "The issuer pairs 520,366 boe/d with assured operational-control Scope 1 and Scope 2. Scope 2 is explicitly location-based and equivalent to market-based. Production is company working-interest production. 520,366 × 365 gives 189,933,590 BOE. The resulting 16.68 kgCO₂e/boe reproduces the issuer's rounded intensity. The issuer says the difference between emissions on financial-control and operational-control bases would be immaterial.",
+    "production_boe": 189933590,
+    "scope_1_emissions": 3084648,
+    "scope_2_emissions": 83001,
+    "production_url": "https://financialfilings.com/filings/tourmaline-oil-corp/environmental-social-information/2024/75637341/",
+    "scope_1_url": "https://financialfilings.com/filings/tourmaline-oil-corp/environmental-social-information/2024/75637341/",
+    "scope_2_url": "https://financialfilings.com/filings/tourmaline-oil-corp/environmental-social-information/2024/75637341/",
+    "locators": {
+      "production": "2023 Sustainability Report p. 76, Total Production",
+      "scope_1": "2023 Sustainability Report pp. 76, 80 and 88, Performance Data, notes and EY assurance",
+      "scope_2": "2023 Sustainability Report pp. 76, 80 and 88, Performance Data, location-based emissions note and EY assurance"
+    }
+  },
+  {
+    "company_name": "International Petroleum Corporation",
+    "official_name": "International Petroleum Corp.",
+    "country": "CAN",
+    "status": "exclude",
+    "note": "2023 operated Scope 1 is 865,305 tCO₂e. Operated Scope 2 is 122,524 tCO₂e from electricity consumption and the report leaves the accounting method unspecified. Group company production includes a small non-operated interest. Matching operated gross BOE and a verified location-based Scope 2 remain unresolved.",
+    "production_boe": null,
+    "scope_1_emissions": 865305,
+    "scope_2_emissions": null,
+    "production_url": "https://www.international-petroleum.com/download/sustainability-report-2023#page=8",
+    "scope_1_url": "https://www.international-petroleum.com/download/sustainability-report-2023#page=40",
+    "scope_2_url": "https://www.international-petroleum.com/download/sustainability-report-2023#page=44",
+    "locators": {
+      "production": "2023 Sustainability Report pp. 7–8, assets and sustainability reporting",
+      "scope_1": "2023 Sustainability Report p. 40, Appendix 1, total direct gross operated emissions",
+      "scope_2": "2023 Sustainability Report pp. 40 and 44, Appendix 1 and footnote 15"
+    }
+  },
+  {
+    "company_name": "PetroReconcavo",
+    "official_name": "Petroreconcavo SA",
+    "country": "BRA",
+    "status": "include",
+    "note": "Gross production is cross-checked against the ANP's 2023 operated totals for Petrorecôncavo, Potiguar E&P, Recôncavo E&P, SPE Miranga and SPE Tiêta. Subtract the ANP well volumes at Tiê and Tartaruga for January–February, before they came under group operational control on March 1. This gives 5,760,096 bbl of liquids and 635,468.969 thousand m³ gas, equivalent to about 9.757 million BOE using 159 m³ per BOE and effectively matching the issuer's 9.756 million BOE. The reported grid Scope 2 is independently consistent with 632,460.23 GJ of acquired electricity and the Brazilian ministry's 2023 grid factor. The 2024 report states Scope 1 as 390,675 tCO₂e and Scope 2 as 6,765 tCO₂e. The 2025 report's totals table gives Scope 1 as 390,676 tCO₂e, while retaining 390,675 as the 2023 baseline. The 2025 report says 2023 fugitive emissions were not quantified. The 2023 report's Scope 2 zero uses wind power contractual factors and is superseded here by the separately verified grid-based figure.",
+    "production_boe": 9756000,
+    "scope_1_emissions": 390675,
+    "scope_2_emissions": 6765,
+    "production_url": "https://www.petroreconcavo.com.br/Download.aspx?Arquivo=OXSl%2FB7SEmrx+HoNzBeFlQ%3D%3D#page=48",
+    "scope_1_url": "https://www.petroreconcavo.com.br/Download.aspx?Arquivo=OXSl%2FB7SEmrx+HoNzBeFlQ%3D%3D#page=48",
+    "scope_2_url": "https://www.petroreconcavo.com.br/Download.aspx?Arquivo=OXSl%2FB7SEmrx+HoNzBeFlQ%3D%3D#page=49",
+    "locators": {
+      "production": "2024 Sustainability Report p. 48, GRI 305-4 Carbon Intensity, 2023 Total Production Value (kBOE)",
+      "scope_1": "2024 Sustainability Report p. 48, GRI 305-5, 2023 base year",
+      "scope_2": "2024 Sustainability Report pp. 48–49, GRI 305-5 and GRI 302-1 electricity consumption and public grid average factor explanation"
+    },
+    "supporting_urls": {
+      "anp_operator_totals": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/anuario-estatistico-2024/csv/anuario-2024-dados_abertos-tabela2-12.csv",
+      "anp_monthly_production_register": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/fase-de-desenvolvimento-e-producao",
+      "anp_operator_register": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/anuario-estatistico-2024/csv/anuario-2024-dados_abertos-quadro2-3.csv",
+      "acquisition_control_date": "https://api.mziq.com/mzfilemanager/v2/d/da55415f-8fdc-4fe0-bf31-87d06908b804/1b142dc9-137e-a514-8cfa-a389e72781c8?origin=1#page=2",
+      "2023_grid_factor": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2024/02/fator-de-emissao-de-co2-na-geracao-de-energia-eletrica-no-brasil-em-2023-e-o-menor-em-12-anos",
+      "scope_1_operational_control_and_fugitives": "https://www.petroreconcavo.com.br/Download.aspx?Arquivo=fehlacjK2HASlwe7XSe9xg%3D%3D#page=50",
+      "issuer_cdp_confirmation": "https://www.petroreconcavo.com.br/Download.aspx?Arquivo=OXSl%2FB7SEmrx+HoNzBeFlQ%3D%3D#page=48"
+    }
+  },
+  {
+    "company_name": "Enauta",
+    "official_name": "Enauta Participações S/A",
+    "country": "BRA",
+    "status": "include",
+    "note": "Gross operational control covers only the Atlanta producing field (the Manati holding was operated by Petrobras). Sum 36 Atlanta records in the ANP offshore monthly well export, yielding 433,283.31 m³ of crude and 19,421,563 m³ of associated gas. Convert oil at 6.28981077 bbl/m³ and gas at 159 m³ per BOE and then sum. The issuer reports both scopes under operational control. The separate positive location-based electricity figure is independently replicated by 1,109.06 GJ ÷ 3.6 × 0.038509565 tCO₂/MWh, before separately documented full I-REC coverage. The detailed table and Integrated Report both use 11.9 tCO₂e. A chart support cell in the Databook has 11.4 tCO₂e. The issuer’s published corporate intensity is a narrower Atlanta OPEX-only measure. The Databook prints 27.8 kgCO₂e/boe for Atlanta including OPEX and CAPEX, which the reported scopes reproduce with the issuer’s oil-only Atlanta denominator. Adding measured associated gas gives 26.61 kgCO₂e/boe in the benchmark.",
+    "production_boe": 2847418.22,
+    "scope_1_emissions": 75750.0,
+    "scope_2_emissions": 11.9,
+    "production_url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/arquivos-fase-de-desenvolvimento-e-producao/arquivos-producao-de-petroleo-e-gas-natural-nacional/pm/producao-mar-2023.csv",
+    "scope_1_url": "https://bravaenergia.com/wp-content/uploads/2024/05/Enauta-DatabookESG2023-EN.xlsx",
+    "scope_2_url": "https://bravaenergia.com/wp-content/uploads/2024/05/Enauta-DatabookESG2023-EN.xlsx",
+    "locators": {
+      "production": "ANP 2023 offshore well production CSV: 36 records with Campo ATLANTA; total oil + associated gas",
+      "scope_1": "2023 ESG Databook, Climate!F69, gross 2023 Scope 1; Climate!B76 operational-control and assurance note",
+      "scope_2": "2023 ESG Databook, Climate!F72 (Localization approach) and Climate!F48 (grid electricity); 2023 Integrated Report p. 33 independently gives 11.9",
+      "scope_3": "2023 ESG Databook Climate!F74, gross Scope 3; F75 separately reports 12.7 tCO₂e biogenic. Category detail unavailable in Databook."
+    },
+    "supporting_urls": {
+      "anp_operator_totals": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/anuario-estatistico-2024/csv/anuario-2024-dados_abertos-tabela2-12.csv",
+      "operated_field_boundary": "https://bravaenergia.com/wp-content/uploads/2024/05/Enauta-RI23-EN.pdf#page=16",
+      "atlas_issuer_oil_crosscheck": "https://bravaenergia.com/wp-content/uploads/2024/05/Enauta-RI23-EN.pdf#page=17",
+      "2023_grid_factor": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2024/02/fator-de-emissao-de-co2-na-geracao-de-energia-eletrica-no-brasil-em-2023-e-o-menor-em-12-anos",
+      "issuer_scope_1_and_2_report": "https://bravaenergia.com/wp-content/uploads/2024/05/Enauta-RI23-EN.pdf#page=7",
+      "issuer_scope_2_i_rec_explanation": "https://bravaenergia.com/wp-content/uploads/2024/05/Enauta-RI23-EN.pdf#page=33"
+    },
+    "scope_3_emissions": 58918.52,
+    "scope_3_url": "https://bravaenergia.com/wp-content/uploads/2024/05/Enauta-DatabookESG2023-EN.xlsx"
+  }
+]

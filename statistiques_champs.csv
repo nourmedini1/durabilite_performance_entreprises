@@ -1,0 +1,79 @@
+champ,type,unite,n,blancs,moyenne,ecart_type,mediane,traitement_si_vide
+company_name,string,,99,0,,,,"Vérifier l’identité, l’année et le classement dans la source avant de joindre la ligne."
+year,integer,,99,0,,,,"Vérifier l’identité, l’année et le classement dans la source avant de joindre la ligne."
+country,string,,99,0,,,,"Vérifier l’identité, l’année et le classement dans la source avant de joindre la ligne."
+sector,string,,99,0,,,,"Vérifier l’identité, l’année et le classement dans la source avant de joindre la ligne."
+source_group,string,,99,0,,,,"Vérifier l’identité, l’année et le classement dans la source avant de joindre la ligne."
+scope_1_emissions,decimal,MtCO₂e,99,0,6.509187711525253,19.668523566791507,0.618587,Chercher la mesure dans l’inventaire du même périmètre. Garder la distinction entre zéro et absence.
+scope_2_emissions,decimal,MtCO₂e,98,1,0.8711450968367347,2.06918849574429,0.025372225,Chercher un Scope 2 par localisation. Une valeur de marché ou un tiret ne remplit pas ce champ.
+scope_3_emissions,decimal,MtCO₂e,74,25,55.06222417054054,128.72101340367473,8.9097735,Chercher le total et les catégories couvertes. Un total partiel peut limiter la comparaison.
+scope_2_market_tco2e,decimal,MtCO₂e,39,60,1.326599938974359,2.556868652325338,0.1345,Chercher la mesure dans l’inventaire du même périmètre. Garder la distinction entre zéro et absence.
+scope_2_unspecified_tco2e,decimal,MtCO₂e,0,99,,,,Chercher la mesure dans l’inventaire du même périmètre. Garder la distinction entre zéro et absence.
+scope_1_2_reported_tco2e,decimal,MtCO₂e,1,98,0.01096041,,0.01096041,Chercher un total explicitement publié. Un total seul ne permet pas de retrouver un scope absent.
+revenue,decimal,GUSD courants,99,0,28.364488506100674,58.43016403479658,6.824007,"Chercher le poste dans les comptes du même exercice et du même périmètre, en gardant la devise."
+net_income,decimal,GUSD courants,99,0,2.6250938622945044,7.290065429300203,0.636066,"Chercher le poste dans les comptes du même exercice et du même périmètre, en gardant la devise."
+total_assets,decimal,GUSD courants,99,0,49.94508578449184,84.84504518661463,21.868164,"Chercher le poste dans les comptes du même exercice et du même périmètre, en gardant la devise."
+profit_margin_pct,decimal,%,99,0,17.90271748534103,70.59453047427954,9.634280647052934,"Vérifier les composantes et le périmètre. Recalculer les ratios dérivés avec un dénominateur non nul. Pour une part publiée, rechercher la valeur d’origine."
+return_on_assets_pct,decimal,%,97,2,7.131370628648642,16.166158005959012,4.939284337506996,Calculer seulement si le résultat et les actifs d’ouverture et de clôture couvrent le même périmètre. Les scissions peuvent empêcher le calcul.
+emissions_intensity,decimal,tCO₂e / M USD,3,96,54.168384976688756,65.24287967913814,16.730362770483207,Attendre des émissions de scopes 1 et 2 de localisation et un chiffre d’affaires observé de même période et périmètre.
+emissions_intensity_indicative_tco2e_per_musd,decimal,tCO₂e / M USD,30,69,150.28870848231446,407.89809642573744,15.951488002633816,"Vérifier les composantes et le périmètre. Recalculer les ratios dérivés avec un dénominateur non nul. Pour une part publiée, rechercher la valeur d’origine."
+indicative_scope_2_basis,string,,30,69,,,,Vérifier le détail dans la source et conserver une cellule vide si la méthode ou la couverture reste inconnue.
+production_boe,decimal,millions de boe,67,32,107.27763304791785,138.26722187137582,42.48415903,Chercher les volumes des mêmes actifs opérés et documenter la conversion en boe. Le champ est hors périmètre pour les autres secteurs.
+scope1_2_intensity_kgco2e_per_boe,decimal,kgCO₂e / boe,67,32,21.65941326984526,14.45408013134999,18.812878947019,"Renseigner pour les producteurs de pétrole et de gaz. Vérifier la période, le périmètre et les composantes avant le calcul."
+sustainability_score,decimal,points sur 100,1,98,19.4,,19.4,Chercher la note dans l’édition du fournisseur. Conserver l’année d’évaluation et l’échelle propres à la note.
+wba_act_score,decimal,points ACT,1,98,11.4,,11.4,Chercher la note dans l’édition du fournisseur. Conserver l’année d’évaluation et l’échelle propres à la note.
+wba_act_core_grade,string,,7,92,,,,Chercher la note dans l’édition du fournisseur. Conserver l’année d’évaluation et l’échelle propres à la note.
+wba_just_transition_score_100,decimal,points sur 100,2,97,6.7,0.0,6.7,Chercher la note dans l’édition du fournisseur. Conserver l’année d’évaluation et l’échelle propres à la note.
+wba_score_reported_100,decimal,points sur 100,10,89,,,,Chercher la note dans l’édition du fournisseur. Conserver l’année d’évaluation et l’échelle propres à la note.
+sustainability_score_other_reported_100,decimal,points sur 100,10,89,,,,Chercher la note dans l’édition du fournisseur. Conserver l’année d’évaluation et l’échelle propres à la note.
+cdp_climate_score,string,,0,99,,,,Les notes CDP sont réservées à un usage autorisé et ne sont pas distribuées avec cette édition.
+cdp_assessment_year,integer,,0,99,,,,Les notes CDP sont réservées à un usage autorisé et ne sont pas distribuées avec cette édition.
+armed_conflict_event,integer,0 / 1,99,0,,,,"Chercher l’indicateur pour le pays du siège et l’année. Pour un événement, seule une absence documentée vaut zéro."
+civil_unrest_event,integer,0 / 1,79,20,,,,"Chercher l’indicateur pour le pays du siège et l’année. Pour un événement, seule une absence documentée vaut zéro."
+natural_disaster_event,integer,0 / 1,70,29,,,,"Chercher l’indicateur pour le pays du siège et l’année. Pour un événement, seule une absence documentée vaut zéro."
+epidemic_event,integer,0 / 1,99,0,,,,"Chercher l’indicateur pour le pays du siège et l’année. Pour un événement, seule une absence documentée vaut zéro."
+recession_event,integer,0 / 1,99,0,,,,"Chercher l’indicateur pour le pays du siège et l’année. Pour un événement, seule une absence documentée vaut zéro."
+nox_tonnes,decimal,tonnes,37,62,17627.411783783784,30555.01720927956,2003.0,Consulter le tableau de rejets et vérifier la substance et l’unité. Garder vide si le rejet manque.
+sox_tonnes,decimal,tonnes,29,70,8922.54972413793,21653.92151236668,331.93,Consulter le tableau de rejets et vérifier la substance et l’unité. Garder vide si le rejet manque.
+so2_tonnes,decimal,tonnes,9,90,5446.022222222222,7407.661939636854,1214.5,Chercher le SO₂ explicitement publié. Le total SOₓ peut l’inclure.
+voc_tonnes,decimal,tonnes,29,70,12135.082758620689,32087.71062519028,922.0,Consulter le tableau de rejets et vérifier la substance et l’unité. Garder vide si le rejet manque.
+particulate_matter_tonnes,decimal,tonnes,21,78,1641.308476190476,4002.8139991454464,93.0,Vérifier la taille des particules publiée et conserver le périmètre d’origine.
+carbon_monoxide_tonnes,decimal,tonnes,4,95,2448.725,4370.079027031434,367.45,Consulter le tableau de rejets et vérifier la substance et l’unité. Garder vide si le rejet manque.
+brent_benchmark_usd_per_bbl,decimal,USD / bbl,67,32,83.64582089552239,10.714784199986676,82.49,Chercher le prix spot annuel Brent de la même année pour les producteurs. Conserver distinct le chiffre d’affaires observé.
+upstream_revenue_brent_proxy_usd,decimal,GUSD courants,67,32,8.988822391604849,11.685448621533412,3.5151006,"Renseigner pour les producteurs de pétrole et de gaz. Vérifier la période, le périmètre et les composantes avant le calcul."
+emissions_intensity_brent_proxy_tco2e_per_musd,decimal,tCO₂e / M USD,67,32,262.439823255872,177.27034821993823,234.78043253418,"Renseigner pour les producteurs de pétrole et de gaz. Vérifier la période, le périmètre et les composantes avant le calcul."
+scope_1_share_pct,decimal,%,6,93,67.04934737266322,50.21997755505549,99.392479745555,"Vérifier les composantes et le périmètre. Recalculer les ratios dérivés avec un dénominateur non nul. Pour une part publiée, rechercher la valeur d’origine."
+scope_2_share_pct,decimal,%,6,93,4.633058622349542,10.542106261559088,0.2650882697525,"Vérifier les composantes et le périmètre. Recalculer les ratios dérivés avec un dénominateur non nul. Pour une part publiée, rechercher la valeur d’origine."
+scope_3_share_pct,decimal,%,6,93,28.317594004987242,44.42000178949088,0.350040627811,"Vérifier les composantes et le périmètre. Recalculer les ratios dérivés avec un dénominateur non nul. Pour une part publiée, rechercher la valeur d’origine."
+country_name,string,,99,0,,,,"Vérifier l’identité, l’année et le classement dans la source avant de joindre la ligne."
+currency,string,,99,0,,,,Vérifier la devise des comptes et le taux annuel documenté avant de convertir.
+native_currency,string,,99,0,,,,Vérifier la devise des comptes et le taux annuel documenté avant de convertir.
+fx_lcu_per_usd,decimal,devise d’origine / USD,99,0,,,,Vérifier la devise des comptes et le taux annuel documenté avant de convertir.
+financial_period_start,date,,67,32,,,,Vérifier la date d’exercice dans les comptes. Utiliser uniquement l’année si la date exacte manque.
+financial_period_end,date,,67,32,,,,Vérifier la date d’exercice dans les comptes. Utiliser uniquement l’année si la date exacte manque.
+revenue_native,decimal,devise d’origine (unité),99,0,,,,"Chercher le poste dans les comptes du même exercice et du même périmètre, en gardant la devise."
+net_income_native,decimal,devise d’origine (unité),99,0,,,,"Chercher le poste dans les comptes du même exercice et du même périmètre, en gardant la devise."
+total_assets_native,decimal,devise d’origine (unité),99,0,,,,"Chercher le poste dans les comptes du même exercice et du même périmètre, en gardant la devise."
+assets_opening_native,decimal,devise d’origine (unité),99,0,,,,"Chercher le poste dans les comptes du même exercice et du même périmètre, en gardant la devise."
+assets_opening_usd,decimal,GUSD courants,99,0,47.23841438179099,79.87866582397675,19.289199,"Chercher le poste dans les comptes du même exercice et du même périmètre, en gardant la devise."
+real_gdp_growth_pct,decimal,%,99,0,2.9072156986409676,2.396141801515981,2.16,"Chercher l’indicateur pour le pays du siège et l’année. Pour un événement, seule une absence documentée vaut zéro."
+scope_2_method,string,,98,1,,,,Vérifier le détail dans la source et conserver une cellule vide si la méthode ou la couverture reste inconnue.
+scope_3_categories_reported,string,,44,55,,,,Vérifier le détail dans la source et conserver une cellule vide si la méthode ou la couverture reste inconnue.
+nmvoc_tonnes,decimal,tonnes,9,90,5950.222222222223,10940.752313915367,2606.0,Consulter le tableau de rejets et vérifier la substance et l’unité. Garder vide si le rejet manque.
+methane_tonnes,decimal,tonnes,18,81,7539.825555555555,6994.304136299027,7794.85,Consulter le tableau de rejets et vérifier la substance et l’unité. Garder vide si le rejet manque.
+boundary_note,string,,78,21,,,,Consulter la provenance et le document d’origine. Un blanc laisse le détail inconnu.
+matched_subset,boolean,,67,32,,,,Vérifier le périmètre de collecte dans boundary_note et les références.
+financial_basis,string,,99,0,,,,Consulter la provenance et le document d’origine. Un blanc laisse le détail inconnu.
+company_name_reported,string,,99,0,,,,"Vérifier l’identité, l’année et le classement dans la source avant de joindre la ligne."
+sector_reported,string,,99,0,,,,"Vérifier l’identité, l’année et le classement dans la source avant de joindre la ligne."
+scope_3_coverage,string,,75,24,,,,Vérifier le détail dans la source et conserver une cellule vide si la méthode ou la couverture reste inconnue.
+rating_as_submitted,string,,27,72,,,,Chercher la note dans l’édition du fournisseur. Conserver l’année d’évaluation et l’échelle propres à la note.
+scope_1_share_reported_pct,decimal,%,26,73,4.313005292219231,3.8350075552301917,4.086508536,"Vérifier les composantes et le périmètre. Recalculer les ratios dérivés avec un dénominateur non nul. Pour une part publiée, rechercher la valeur d’origine."
+scope_2_share_reported_pct,decimal,%,26,73,2.709962017283077,5.200563049105463,0.49505876755,"Vérifier les composantes et le périmètre. Recalculer les ratios dérivés avec un dénominateur non nul. Pour une part publiée, rechercher la valeur d’origine."
+scope_3_share_reported_pct,decimal,%,26,73,92.97703269115385,7.056291530556152,95.45307156,"Vérifier les composantes et le périmètre. Recalculer les ratios dérivés avec un dénominateur non nul. Pour une part publiée, rechercher la valeur d’origine."
+event_note_reported,string,,9,90,,,,Consulter la provenance et le document d’origine. Un blanc laisse le détail inconnu.
+company_id,string,,99,0,,,,"Vérifier l’identité, l’année et le classement dans la source avant de joindre la ligne."
+source_file,string,,99,0,,,,Consulter la provenance et le document d’origine. Un blanc laisse le détail inconnu.
+source_location,string,,99,0,,,,Consulter la provenance et le document d’origine. Un blanc laisse le détail inconnu.
+data_source,string,,99,0,,,,Consulter la provenance et le document d’origine. Un blanc laisse le détail inconnu.
+notes,string,,87,12,,,,Consulter la provenance et le document d’origine. Un blanc laisse le détail inconnu.

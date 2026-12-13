@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "date": "2026-12-12",
+  "entrees": {
+    "annees_comparables.csv": "38456b1ae41334cca21e22fd647ce0f6fd9c246e6dc862a9995e3f5c8161ff9c",
+    "comparaison_act_2023.csv": "cf307f3428d3010f72f5566f0832b2f14924414370724220ecc853d760e9dfff",
+    "composantes_production.csv": "542731f27e3a18cc88d4b51c76808d1b9e96ac2a440d42cbdacc9c98124841d9",
+    "contexte_pays.csv": "4f85ad7bd5d4aa377ca8a25025824bdf96bc34603e6852c525ab0d4d240e2843",
+    "observations_normalisees.json": "56d404484c6e23a30c717feb03512a6ff0f8024788dac5a636fa922de046859d",
+    "provenance_contexte.csv": "6dad5f4605016791b85d4b5875871aa26c701ef73dbae2afc738488fefe6d824",
+    "releves_cdp.json": "1cc5157a3f7f83a4f8b38d2b394c40785c8bde2b9d23a88168545a761c077158",
+    "releves_emissions.json": "a67fbe5471e9e3a8fe530e125593a600e808983406cf7c6ebbff376a4086c4f2",
+    "releves_finance.json": "a3d348f739aee5313febcaa229e966c8baccea7e024e7cea0dbbfca755dd0fd3",
+    "releves_ouverture.json": "dea1b46f7148a0b5af2cec1a789a6a5885eb512fcbd7237d70f6bd2b1f590e21"
+  },
+  "sorties": {
+    "dataset.csv": "6608ab5c7131ce185c45ee3feb0a3ed26ffb56b33938c9fe8d8e4e8be24af474",
+    "dataset.csv-metadata.json": "6263e87c01054e711aee6ec49beb5fbfda6c9c01e8e697d3a3332367ff69ab54",
+    "metadata.csv": "7bc1e90369d68f35285fbb3d9e40d1839debaa443ec476e3c324a52bacf502df"
+  }
+}
